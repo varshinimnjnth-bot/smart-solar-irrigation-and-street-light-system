@@ -1,6 +1,6 @@
 ☀️ Smart Solar Irrigation and Street Lighting System
 
-![Smart Solar Project](idt1_ph.jpeg)
+![Smart Solar Project](idt1.ph.jpeg)
 
 An IoT-based academic project combining renewable solar energy, automatic irrigation and smart street lighting.
 
